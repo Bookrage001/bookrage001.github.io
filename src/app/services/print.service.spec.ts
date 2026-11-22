@@ -32,7 +32,7 @@ describe('PrintService', () => {
   });
 
   it('should call window.print when print method is invoked', () => {
-    spyOn(window, 'print');
+    vi.spyOn(window, 'print').mockReturnValue(undefined);
     service.print();
     expect(window.print).toHaveBeenCalled();
   });
