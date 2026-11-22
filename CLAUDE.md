@@ -50,7 +50,7 @@ These rules apply to **new and touched code**. Much of the existing code predate
 
 ## Testing
 
-- Jasmine + TestBed. See `.github/instructions/angular-tests.instructions.md` for setup style.
+- Vitest + TestBed (Angular's `@angular/build:unit-test` builder, jsdom). Use Vitest APIs (`vi.spyOn`, `vi.fn`), not Jasmine. See `.github/instructions/angular-tests.instructions.md` for setup style.
 - Structure tests as Arrange / Act / Assert.
 - Name `it()` blocks after the behaviour: `'should <expected result> when <scenario>'`.
 - Any new component or service gets a spec, even if it's only `should create` plus assertions for the behaviour you added.

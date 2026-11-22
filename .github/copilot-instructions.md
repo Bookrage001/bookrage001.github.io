@@ -18,7 +18,7 @@
 - Install dependencies with `npm install`.
 - Start the dev server with `npm start`.
 - Build with `npm run build`; create the production output in `docs/` with `npm run build:prod`.
-- Run unit tests with `npm test`.
+- Run unit tests once with `npm test`, or in watch mode with `npm run test:watch`. Tests use Vitest through the `@angular/build:unit-test` builder (`test` target in `angular.json`, jsdom, global setup in `src/test-setup.ts`).
 - Run lint checks with `npm run lint`.
 
 ## Minimal Changes (Cleanse Rule)
