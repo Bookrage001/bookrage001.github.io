@@ -100,7 +100,8 @@
             "tsConfig": "tsconfig.spec.json",
             "polyfills": [
               "zone.js",
-              "zone.js/testing"
+              "zone.js/testing",
+              "zone.js/plugins/vitest-patch"
             ]
           }
         },
