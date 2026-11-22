@@ -8,7 +8,7 @@ describe('LineGraphComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ LineGraphComponent ]
+      imports: [ LineGraphComponent ]
     })
     .compileComponents();
   });

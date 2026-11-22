@@ -102,6 +102,9 @@
               "zone.js",
               "zone.js/testing",
               "zone.js/plugins/vitest-patch"
+            ],
+            "setupFiles": [
+              "src/test-setup.ts"
             ]
           }
         },

@@ -8,7 +8,7 @@ describe('TickTackToeComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ TickTackToeComponent ]
+      imports: [ TickTackToeComponent ]
     })
     .compileComponents();
   });

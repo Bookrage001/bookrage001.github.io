@@ -8,7 +8,7 @@ describe('DocumentationComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ DocumentationComponent ]
+      imports: [ DocumentationComponent ]
     })
     .compileComponents();
 
