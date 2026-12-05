@@ -8,7 +8,7 @@ describe('BigonotationComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ BigonotationComponent ]
+      imports: [ BigonotationComponent ]
     })
     .compileComponents();
 

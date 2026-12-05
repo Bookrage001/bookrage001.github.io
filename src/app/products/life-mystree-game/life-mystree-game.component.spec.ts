@@ -8,7 +8,7 @@ describe('LifeMystreeGameComponent', () => {
 
   beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
-      declarations: [ LifeMystreeGameComponent ]
+      imports: [ LifeMystreeGameComponent ]
     })
     .compileComponents();
   }));

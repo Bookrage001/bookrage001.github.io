@@ -8,7 +8,7 @@ describe('MinecraftComponent', () => {
 
   beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
-      declarations: [ MinecraftComponent ]
+      imports: [ MinecraftComponent ]
     })
     .compileComponents();
   }));

@@ -92,6 +92,22 @@
             "buildTarget": "bookrage001:build"
           }
         },
+        "test": {
+          "builder": "@angular/build:unit-test",
+          "options": {
+            "runner": "vitest",
+            "buildTarget": "bookrage001:build",
+            "tsConfig": "tsconfig.spec.json",
+            "polyfills": [
+              "zone.js",
+              "zone.js/testing",
+              "zone.js/plugins/vitest-patch"
+            ],
+            "setupFiles": [
+              "src/test-setup.ts"
+            ]
+          }
+        },
         "lint": {
           "builder": "@angular-eslint/builder:lint",
           "options": {

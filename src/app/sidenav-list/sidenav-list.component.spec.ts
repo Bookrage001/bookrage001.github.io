@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 
 import { SidenavListComponent } from './sidenav-list.component';
 
@@ -8,7 +9,8 @@ describe('SidenavListComponent', () => {
 
   beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
-      declarations: [ SidenavListComponent ]
+      imports: [ SidenavListComponent ],
+      providers: [provideRouter([])]
     })
     .compileComponents();
   }));

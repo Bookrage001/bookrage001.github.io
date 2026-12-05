@@ -8,7 +8,7 @@ describe('BlogComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ BlogComponent ]
+      imports: [ BlogComponent ]
     })
     .compileComponents();
   });

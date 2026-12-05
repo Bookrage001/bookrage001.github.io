@@ -1,4 +1,5 @@
 import { ComponentFixture, TestBed, waitForAsync } from '@angular/core/testing';
+import { provideRouter } from '@angular/router';
 
 import { ProductsComponent } from './products.component';
 
@@ -8,7 +9,8 @@ describe('ProductsComponent', () => {
 
   beforeEach(waitForAsync(() => {
     TestBed.configureTestingModule({
-      declarations: [ ProductsComponent ]
+      imports: [ ProductsComponent ],
+      providers: [provideRouter([])]
     })
     .compileComponents();
   }));

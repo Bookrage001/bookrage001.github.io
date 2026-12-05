@@ -8,7 +8,7 @@ describe('FarenheightToCelsiusComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ FarenheightToCelsiusComponent ]
+      imports: [ FarenheightToCelsiusComponent ]
     })
     .compileComponents();
   });

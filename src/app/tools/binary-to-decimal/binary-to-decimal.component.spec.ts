@@ -8,7 +8,7 @@ describe('BinaryToDecimalComponent', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      declarations: [ BinaryToDecimalComponent ]
+      imports: [ BinaryToDecimalComponent ]
     })
     .compileComponents();
   });

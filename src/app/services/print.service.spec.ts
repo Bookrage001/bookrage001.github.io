@@ -1,5 +1,6 @@
 import { TestBed } from '@angular/core/testing';
-import { HttpClientTestingModule } from '@angular/common/http/testing';
+import { provideHttpClient } from '@angular/common/http';
+import { provideHttpClientTesting } from '@angular/common/http/testing';
 import { PrintService } from './print.service';
 
 describe('PrintService', () => {
@@ -7,8 +8,7 @@ describe('PrintService', () => {
 
   beforeEach(() => {
     TestBed.configureTestingModule({
-      imports: [HttpClientTestingModule],
-      providers: [PrintService]
+      providers: [PrintService, provideHttpClient(), provideHttpClientTesting()]
     });
     service = TestBed.inject(PrintService);
   });
@@ -32,7 +32,7 @@ describe('PrintService', () => {
   });
 
   it('should call window.print when print method is invoked', () => {
-    spyOn(window, 'print');
+    vi.spyOn(window, 'print').mockReturnValue(undefined);
     service.print();
     expect(window.print).toHaveBeenCalled();
   });
